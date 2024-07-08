@@ -6,6 +6,8 @@
 * Использование BaseError
 * Переопределение StatusCode
 
+***
+
 ### English
 * Using ExecutionResult
 * Using ExecutionResult&lt;TSuccessResult&gt;
