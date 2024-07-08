@@ -1,10 +1,10 @@
-> #### Русский
-> * Использование ExecutionResult
-> * Использование ExecutionResult&lt;TSuccessResult&gt;
-> * Взаимное использование ExecutionResult и ExecutionResult<TSuccessResult>
-> * Использование в контроллерах
-> * Использование BaseError
-> * Переопределение StatusCode
+#### Русский
+* Использование ExecutionResult
+* Использование ExecutionResult&lt;TSuccessResult&gt;
+* Взаимное использование ExecutionResult и ExecutionResult<TSuccessResult>
+* Использование в контроллерах
+* Использование BaseError
+* Переопределение StatusCode
 
 > #### English
 > * Using ExecutionResult
