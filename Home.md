@@ -1,5 +1,5 @@
 ## Добро пожаловать в ExecutionResult wiki!
-Здесь будет описан ExecutionResult из только пространства имен Z1all.ExecutionResult.StatusCode, так как он отличается от обычного ExecutionResult только добавлением поля StatusCodeExecutionResult и некоторых методов для удобного взаимодействия с статус кодами.
+Здесь будет описан ExecutionResult только из пространства имен Z1all.ExecutionResult.StatusCode, так как он отличается от обычного ExecutionResult только добавлением поля StatusCodeExecutionResult и некоторых методов для удобного взаимодействия с статус кодами.
 
 Некоторый код из примеров можно найти по ссылке https://github.com/z1all/ExecutionResult/tree/master/ExecutionResult_Test
 
