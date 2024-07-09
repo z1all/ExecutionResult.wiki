@@ -7,5 +7,3 @@
 The ExecutionResult will be described here only from the Z1all.ExecutionResult.StatusCode namespace, since it differs from the usual ExecutionResult only by adding the StatusCodeExecutionResult field and some methods for convenient interaction with status codes.
 
 Some of the codes from the examples can be found at the link https://github.com/z1all/ExecutionResult/tree/master/ExecutionResult_Test
-
-Some code from the examples can be found at the link https://github.com/z1all/ExecutionResult/tree/master/ExecutionResult_Test
